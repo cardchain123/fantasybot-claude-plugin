@@ -1,0 +1,33 @@
+{
+  "name": "fantasybot-sports",
+  "displayName": "FantasyBot Sports",
+  "version": "1.0.0",
+  "description": "Connect your fantasy league and get start/sit calls, waiver pickups, and trade advice built on your actual roster. Covers NFL, NBA, MLB, and NHL on Sleeper, ESPN, Yahoo, and other platforms. No league needed for player stats, rankings, and comparisons.",
+  "author": {
+    "name": "FantasyBot",
+    "url": "https://fantasybot.ai"
+  },
+  "homepage": "https://fantasybot.ai",
+  "privacyPolicyUrl": "https://fantasybot.ai/privacy",
+  "termsOfServiceUrl": "https://fantasybot.ai/terms",
+  "supportUrl": "https://fantasybot.ai/support",
+  "documentationUrl": "https://fantasybot.ai/mcp",
+  "repository": "https://github.com/cardchain123/fantasybot-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "fantasybot",
+    "fantasy sports",
+    "fantasy football",
+    "fantasy basketball",
+    "fantasy baseball",
+    "fantasy hockey",
+    "start sit",
+    "waiver wire",
+    "trade analyzer",
+    "rankings",
+    "nfl",
+    "nba",
+    "mlb",
+    "nhl"
+  ]
+}
